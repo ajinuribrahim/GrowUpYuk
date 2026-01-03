@@ -1,0 +1,19 @@
+{
+  "name": "growupyuk-api",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "4.18.2",
+    "body-parser": "1.20.2",
+    "jsonwebtoken": "9.0.0",
+    "cors": "2.8.5",
+    "pg": "8.11.0",
+    "swagger-ui-express": "4.6.2",
+    "yamljs": "0.3.0",
+    "multer": "1.4.5-lts.1"
+  }
+}

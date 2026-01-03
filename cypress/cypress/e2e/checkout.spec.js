@@ -1,0 +1,1 @@
+describe('Checkout → Onboarding → Project', ()=>{ it('demo purchase flow', ()=>{ cy.visit('/packages'); cy.contains('Beli Paket').first().click(); cy.url().should('include','/checkout'); cy.get('input').type('Test User'); cy.contains('Bayar').click(); cy.wait(500); }); });

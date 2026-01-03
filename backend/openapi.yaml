@@ -1,0 +1,42 @@
+openapi: 3.0.0
+info:
+  title: GrowUpYuk! API (Demo)
+  version: 0.1.0
+paths:
+  /api/checkout:
+    post:
+      summary: Create checkout/order (demo)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                packageId:
+                  type: string
+                name:
+                  type: string
+      responses:
+        '200':
+          description: Created
+  /api/webhooks/payment:
+    post:
+      summary: Payment webhook (demo)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                orderId: { type: string }
+                status: { type: string }
+      responses:
+        '200': { description: ok }
+  /api/projects:
+    get:
+      summary: List projects (demo)
+      responses:
+        '200':
+          description: OK
